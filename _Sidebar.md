@@ -16,6 +16,16 @@
 - [Scarecrow](Blocks#Scarecrow)
 ### Items
 ### Effects
+- [Satiation](Effects#Satiation)
+- [Sweets](Effects#Sweets)
+- [Rested](Effects#Rested)
+- [Sustenance](Effects#Sustenance)
+- [Feast](Effects#Feast)
+- [Farmer's Blessing](Effects#Farmers-Blessing)
+- [Grandma's Blessing](Effects#Grandmas-Blessing)
+- [Cluck](Effects#Cluck)
+- [Horse Fodder](Effects#Horse-Fodder)
+- [Dog Food](Effects#Dog-Food)
 
 
 
