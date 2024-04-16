@@ -68,7 +68,7 @@ The "Cluck" effect increases the rate of egg laying and feather shedding when Ch
 ### Horse Fodder
 <img src="https://imgur.com/J1KFzmp.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "Horse Fodder" effect increases the jump strength and speed of horses when fed to them.
+The "Horse Fodder" effect increases the jump strength and speed of Horses.
 
 <br>
 
@@ -77,6 +77,15 @@ The "Horse Fodder" effect increases the jump strength and speed of horses when f
 ### Dog Food
 <img src="https://imgur.com/BP2IVv9.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "Dog Food" effect increases the attack damage, attack speed, and knockback resistance of Wolves when fed to them.
+The "Dog Food" effect increases the attack damage, attack speed, and knockback resistance of Wolves.
+
+<br>
+
+***
+
+### Cat Food
+<img src="https://imgur.com/YPOmQvB.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
+
+The "Cat Food" effect restores health. Cats only!
 
 <br>
