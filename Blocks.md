@@ -166,6 +166,26 @@ Most meals can be eaten up to 4 times when placed.
 
 ***
 
+### Window Sill
+<img src="https://imgur.com/znHmtYb.png" alt="rope" align="left" width="50" height="50" style="margin-right:20px;">
+
+Decorate your Farmhouse! Fits up to 2 small flowers. 
+
+<br>
+
+**Note:** All Flowers using the #small_flowers tag can be placed inside of it.
+
+*** 
+
+### Toolrack
+<img src="https://imgur.com/WNlV8pe.png" alt="rope" align="left" width="50" height="50" style="margin-right:20px;">
+
+The ideal storage solution for your tools and pans.
+
+<br>
+
+***
+
 ### Scarecrow
 <img src="https://imgur.com/4QyLG1j.png" alt="banner" align="left" width="50" height="50" style="margin-right:20px;">
 The Scarecrow is awarded to all players who have crafted all different Food Items from the Farm & Charm Mod.
