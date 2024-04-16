@@ -13,6 +13,8 @@
 - [Feeding Trough](Blocks#Feeding-Trough)
 - [Water Sprinkler](Blocks#Water-Sprinkler)
 - [Food Blocks](Blocks#Food-Blocks)
+- [Window Sill](Blocks#Window-Sill)
+- [Toolrack](Blocks#Toolrack)
 - [Scarecrow](Blocks#Scarecrow)
 ### Items
 - [Food](Items#Food)
