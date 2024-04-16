@@ -15,6 +15,14 @@
 - [Food Blocks](Blocks#Food-Blocks)
 - [Scarecrow](Blocks#Scarecrow)
 ### Items
+- [Food](#Food)
+- [Tea](#Tea)
+- [Rotten Tomato](#Rotten-Tomato)
+- [Dog Food](#Dog-Food)
+- [Cat Food](#Cat-Food)
+- [Horse Fodder](#Horse-Fodder)
+- [Chicken Feed](#Chicken-Feed)
+- [Fertilizer](#Fertilizer)
 ### Effects
 - [Satiation](Effects#Satiation)
 - [Sweets](Effects#Sweets)
