@@ -31,6 +31,7 @@ Want to share the tea with your friends? Place the tea jug and take an extra cup
 <img src="https://imgur.com/no6vGeW.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
 
 So, this is definitely not edible! 
+
 <br>
 
 Better throw it away. Or throw it at other creatures (...players?) to hit them. Poisons affected targets for a few seconds.
