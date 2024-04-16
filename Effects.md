@@ -1,21 +1,21 @@
 ### Satiation
 <img src="https://imgur.com/kog9Oyk.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The Satiation Effect prevents you from getting too hungry too quickly. It ensures that your food exhaustion levels are managed, especially when they're injured but not healing naturally.
+The "Satiation" effect prevents you from getting too hungry too quickly. It ensures that your food exhaustion levels are managed, especially when they're injured but not healing naturally.
 
 ***
 
 ### Sweets
 <img src="https://imgur.com/U3bBDx5.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "SweetsEffect" boosts your attributes, such as movement speed, attack speed, and attack damage, making you more effective in navigating and fighting. Stackable up to 10 times. 
+The "Sweets" effect boosts your attributes, such as movement speed, attack speed, and attack damage, making you more effective in navigating and fighting. Stackable up to 10 times. 
 
 ***
 
 ### Rested
 <img src="https://imgur.com/qBAcOxQ.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "Rested" increases gained Experience Points. 
+The "Rested" effect increases gained Experience Points. 
 
 <br>
 
@@ -24,7 +24,7 @@ The "Rested" increases gained Experience Points.
 ### Sustenance
 <img src="https://imgur.com/B05I8P6.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "Sustenance" increases increases your Hunger by 1 every 6 seconds. If your Hunger Bar is full it will instead regenerate your Health by 1 every 6 seconds. 
+The "Sustenance" effect increases your Hunger by 1 every 6 seconds. If your Hunger Bar is full it will instead regenerate your Health by 1 every 6 seconds. 
 
 <br> 
 
