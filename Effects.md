@@ -77,6 +77,6 @@ The "Horse Fodder" effect increases the jump strength and speed of horses when f
 ### Dog Food
 <img src="https://imgur.com/BP2IVv9.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
-The "Dog Food" effect increases the attack damage, attack speed, and knockback resistance of dogs when fed to them.
+The "Dog Food" effect increases the attack damage, attack speed, and knockback resistance of Wolves when fed to them.
 
 <br>
