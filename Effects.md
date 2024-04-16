@@ -3,16 +3,12 @@
 
 The Satiation Effect prevents you from getting too hungry too quickly. It ensures that your food exhaustion levels are managed, especially when they're injured but not healing naturally.
 
-<br>
-
 ***
 
 ### Sweets
 <img src="https://imgur.com/U3bBDx5.png" alt="toxic" align="left" width="50" height="50" style="margin-right:20px;">
 
 The "SweetsEffect" boosts your attributes, such as movement speed, attack speed, and attack damage, making you more effective in navigating and fighting. Stackable up to 10 times. 
-
-<br>
 
 ***
 
@@ -30,7 +26,7 @@ The "Rested" increases gained Experience Points.
 
 The "Sustenance" increases increases your Hunger by 1 every 6 seconds. If your Hunger Bar is full it will instead regenerate your Health by 1 every 6 seconds. 
 
-<br>
+<br> 
 
 ***
 
