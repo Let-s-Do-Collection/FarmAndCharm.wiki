@@ -178,3 +178,7 @@ It increases the growth speed of all Crops within a short range by 10%.
 <br>
 
 Thank you for playing Farm & Charm! ❤️
+
+<br>
+
+**Note:** The scarecrow is animated and sways in the wind, varying in intensity depending on the weather.
