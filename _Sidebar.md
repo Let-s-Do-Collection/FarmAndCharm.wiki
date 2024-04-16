@@ -36,6 +36,7 @@
 - [Cluck](Effects#Cluck)
 - [Horse Fodder](Effects#Horse-Fodder)
 - [Dog Food](Effects#Dog-Food)
+- [Cat Food](Effects#Cat-Food)
 
 
 
