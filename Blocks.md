@@ -70,7 +70,7 @@ The processing time varies depending on the material: while meat takes about a s
 ### Crafting Bowl
 <img src="https://imgur.com/MoOubQO.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
 
-The Crafting Bowl is used to make various types of dough.
+The Crafting Bowl is used to make various types of dough, cereals, salads and much more.
 
 <br>
 
@@ -134,7 +134,7 @@ Can be filled with up to 4 seeds. Friendly and neutral animals in the vicinity w
 
 <br>
 
-Note: It does not matter which type of seeds you use. All seeds work for all animals.
+**Note:** It does not matter which type of seeds you use. All seeds work for all animals.
 
 ***
 
