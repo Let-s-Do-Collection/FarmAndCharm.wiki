@@ -1,6 +1,7 @@
 ### Misc
 - [Worldgen](misc#Worldgen)
 - [Carts](misc#Carts)
+- [Breeding & Feeding](misc#Carts)
 ### Blocks
 - [Stove](Blocks#Stove)
 - [Cooking Pot](Blocks#Cooking-Pot)
