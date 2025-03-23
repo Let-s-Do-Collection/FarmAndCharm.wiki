@@ -66,3 +66,18 @@ The respective hotkeys can be changed in the settings.
 <div align="center">
   <img src="https://imgur.com/gQUtQHd.png" alt="display" width="750"/>
 </div>
+
+***
+
+**Breeding & Feeding**
+With the 1.0.6 update, various farm animals can now be fed, tamed, and bred using **Farm&Charm** crops.
+
+|            | Horses | Chickens | Foxes | Parrots | Pigs | Rabbits |
+|------------|:------:|:--------:|:-----:|:-------:|:----:|:-------:|
+| **Barley**  |   X    |          |       |         |  X   |         |
+| **Oat**     |   X    |          |       |         |  X   |         |
+| **Corn**    |        |    X     |       |    X    |  X   |         |
+| **Tomato**  |        |          |       |         |  X   |         |
+| **Strawberry** |      |          |   X   |         |  X   |    X    |
+| **Onion**   |        |          |       |         |  X   |         |
+| **Lettuce** |        |          |       |         |  X   |    X    |
