@@ -41,6 +41,19 @@ Better throw it away - or use it as a weapon by tossing it at other creatures (o
 
 ***
 
+### Pitchfork
+<img src="https://imgur.com/jKta8os.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
+
+Same functionality as a hoe. 
+
+<br>
+
+When used on Fertilized Soil, see [Fertilized Soil](https://github.com/satisfyu/FarmAndCharm/wiki/Blocks#fertilized-soil).
+ 
+<br>
+
+***
+
 ### Dog Food
 <img src="https://imgur.com/0Qphr9p.png" alt="barrel" align="left" width="50" height="50" style="margin-right:20px;">
 
