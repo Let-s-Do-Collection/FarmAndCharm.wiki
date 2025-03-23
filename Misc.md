@@ -73,7 +73,7 @@ The respective hotkeys can be changed in the settings.
 
 ***
 
-**Breeding & Feeding**
+### Breeding & Feeding
 With the 1.0.6 update, various farm animals can now be fed, tamed, and bred using **Farm&Charm** crops.
 
 <div align="center">
