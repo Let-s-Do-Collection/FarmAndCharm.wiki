@@ -5,6 +5,8 @@ After successfully adding Farm & Charm to your mods, you will be able to discove
 
 <br>
 
+<div align="center">
+
 |                 | Plains | Sunflower Plains | River | Savanna | Badlands | Swamp | Meadow | Taiga | Forest |
 |-----------------|:------:|:----------------:|:-----:|:-------:|:--------:|:-----:|:------:|:-----:|:------:|
 | **Wild Barley** |   X    |        X         |   X   |    X    |          |       |        |       |        |
@@ -19,6 +21,8 @@ After successfully adding Farm & Charm to your mods, you will be able to discove
 | **Wild Lettuce**|   X    |                  |       |         |          |   X   |    X   |       |    X   |
 | **Wild Carrots**|   X    |                  |       |         |          |   X   |    X   |       |    X   |
 | **Wild Strawberries**| X |                  |       |         |          |   X   |    X   |       |    X   |
+
+</div>
 
 <br> 
 
@@ -72,6 +76,8 @@ The respective hotkeys can be changed in the settings.
 **Breeding & Feeding**
 With the 1.0.6 update, various farm animals can now be fed, tamed, and bred using **Farm&Charm** crops.
 
+<div align="center">
+
 |            | Horses | Chickens | Foxes | Parrots | Pigs | Rabbits |
 |------------|:------:|:--------:|:-----:|:-------:|:----:|:-------:|
 | **Barley**  |   X    |          |       |         |  X   |         |
@@ -81,3 +87,6 @@ With the 1.0.6 update, various farm animals can now be fed, tamed, and bred usin
 | **Strawberry** |      |          |   X   |         |  X   |    X    |
 | **Onion**   |        |          |       |         |  X   |         |
 | **Lettuce** |        |          |       |         |  X   |    X    |
+
+</div>
+
