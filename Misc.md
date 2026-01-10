@@ -54,19 +54,6 @@ Ideal for creating larger areas of farmland. Drag the cart over grass blocks for
 
 <br>
 
-**Usage**
-
-
-Press (default) "R" to couple / pick up the cart.
-
-Press (default) "G" to open the chest.
-
-Right-click to sit on the cart.
-
-**Note:** Make sure you're targeting the cart.
-
-The respective hotkeys can be changed in the settings.
-
 <div align="center">
   <img src="https://imgur.com/gQUtQHd.png" alt="display" width="750"/>
 </div>
